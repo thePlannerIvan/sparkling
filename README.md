@@ -1,72 +1,62 @@
 # Sparkling
 
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-2563eb)](LICENSE)
 
-**不是一个只会说“您说得太对了”的笔记整理器，而是一个带着材料和你短兵相接的思考对手——专攻用“反常撞击 + PO 挑衅 + 奥卡姆剃刀”陪你打穿业务卡点。**
+**不是一个只会说“您说得太对了”的笔记整理器，而是一个带着材料和你短兵相接的思考对手——专攻用反常撞击、横向挑衅与奥卡姆剃刀陪你打穿业务卡点。**
 
 > 作者：阿祖不看 TVC（小红书同名）· [demyth.info](https://demyth.info) · [Lawyif@163.com](mailto:Lawyif@163.com)
 
 ---
 
-## 一句话看懂：它和普通 AI 聊天有什么根本区别？
+## 一句话看懂：它帮你做什么
 
-你把一份复杂问题和背景材料扔给普通聊天窗口，AI 通常会直接给你吐出一篇 1500 字四平八稳的《深度原因分析综述》——读起来每一条都对，合上屏幕一条都没用。
+你把一份复杂业务难题和背景材料扔给普通聊天窗口，AI 通常会直接给你吐出一篇 1500 字四平八稳的《深度原因分析综述》——读起来每一条都对，合上屏幕一条都没用。
 
-**Sparkling** 制定了一套“高摩擦力共创协议”：
-
-- **先定目标方向，像真人直接开聊**：不写长篇综述，也不念“反常点 / 概念混成”这类方法论黑话；先对齐要做成什么事，顺手点出材料里最扎眼的矛盾直接开聊；
-- **每轮约 250 字短兵交锋**：接住你的直觉，用反常识追问或跨角度联想暗中刺一刀，每轮只留**一个最关键的抉择**交给你，不替你预设答案；
-- **背后维护一棵思维演化树（`sparkling-whiteboard.md`）**：用 `正在聊 / 已定 / 已否 / 待重看 / 待聊` 追踪思路演变，否掉的旧思路和旧说法不再倒退重启；上游改道时下游自动标出重看，只在拐点亮出 3–5 行精简进度顾及全局，支持跨会话续接。
-
----
-
-## 实际研讨长什么样？（交互流程与两个出口）
+**Sparkling** 制定了一套“高认知摩擦力共创协议”，让 AI 像高手一样陪你一轮轮碰撞：
 
 ```text
-你的目标 + 材料（或已有 sparkling-whiteboard.md 半成品续接）
-  → 先定目标与方向：对齐要做成什么事、最终目的与切入口，不写长综述
-  → 一轮轮自然交锋：~250 字短回合（接直觉 → 反常识追问/跨角度联想 → 单点抉择）⇄ 拐点亮进度切枝
-  → 剪除打补丁的解释，缺关键外部事实时提示 /research 补证
-  → 主要分支落定后输出两类精炼交付之一：
-       ├─ 出口 A：一页纸《Aha! Moment 顿悟纪要》（核心判断与底层真相 + 事实咬合与剃刀检验 + 下一步动作）
-       └─ 出口 B：《关键分歧与取证清单》（当前边界与领先判断 + 可转 /research 的取证清单）
+你的业务目标 + 零散材料（或带着已有研讨白板续接）
+  → 1. 先定目标与方向：对齐要做成什么事与切入口，不写长篇综述，先点出材料里最扎眼的矛盾
+  → 2. ~250 字短兵交锋：接住你的直觉，用反常识追问或跨角度联想刺一刀，每轮只留一个关键抉择给你
+  → 3. 背后维护思维演化树：已否决的旧思路不再倒退重启，上游改道时下游自动标出重看，缺事实时提示补证
+  → 4. 主要分支落定后输出两类精炼交付之一：
+       ├─ 出口 A：一页纸《Aha! Moment 顿悟纪要》（核心判断 + 事实咬合 + 下一步动作）
+       └─ 出口 B：《关键分歧与取证清单》（当前领先判断 + 待取证清单）
 ```
 
 ---
 
 ## 什么时候选我 vs 选别的 Skill
 
-| 你的情景 | 用哪个 Skill | 原因 |
+| 你的当下需求 | 用哪个 Skill | 分工 |
 | --- | --- | --- |
 | 卡在某个业务反常（如“满意度涨了但续费跌了”），手头有点材料想撞破思维惯性 | **本 Skill (`sparkling`)** | 高摩擦、快节奏、共创底层因果解释 |
 | 手头是几百条访谈原话/社媒评论，需要全量分门别类并审计正反比例 | [`planners-quali-box`](https://github.com/thePlannerIvan/planners-quali-box) | `quali-box` 负责全量语料编码与可回源研究报告，不适合当轻快头脑风暴 |
-| 已经讨论清楚核心判断，要把多家观点整理成整套商业提案 Storyline | [`Planners-Proposal-System`](https://github.com/thePlannerIvan/Planners-Proposal-System) | `Proposal` 内部讨论阶段本身就会调用 `sparkling`，但更重主线组织与工作台交付 |
+| 已经讨论清楚核心判断，要把多家观点整理成整套商业提案主线并上工作台打磨 | [`planners-proposal`](https://github.com/thePlannerIvan/planners-proposal) | `Proposal` 内部讨论阶段会按需调用 `sparkling`，但更重主线组织与工作台交付 |
 
 ---
 
-## 快速开始与安装
+## 30 秒上手与安装
 
-### 1. 安装
+### 方式一：通用 Agent 平台（Claude Code / Codex / Antigravity / Cursor，零插件即用）
 
-**DSH 用户**：通过 [Planners Form](https://github.com/thePlannerIvan/planners-form) 安装 `planners-proposal` 时会一并装好，之后可直接在对话里调用 `sparkling`。
+**安装提示词（直接发给你的 Agent）**：
 
-**Codex / Claude Code 用户：**
-
-```bash
-npx skills add https://github.com/thePlannerIvan/sparkling --skill sparkling
+```text
+请帮我安装 sparkling Skill：使用 npx skills add 安装 https://github.com/thePlannerIvan/sparkling。
 ```
 
-或克隆到本地 Skill 目录：
+或自己手动在终端运行（纯工作流协议 Skill，**不依赖任何脚本或第三方包**，装上即用）：
 
 ```bash
-git clone https://github.com/thePlannerIvan/sparkling.git ~/.codex/skills/sparkling
-# 或
-git clone https://github.com/thePlannerIvan/sparkling.git ~/.claude/skills/sparkling
+npx skills add https://github.com/thePlannerIvan/sparkling --skill sparkling -y
 ```
 
-*(纯工作流协议 Skill：**不依赖任何脚本或 DSH 插件**；推导卡在缺少外部新事实时，会提示你可选配合环境里的 `/research` 收集原始证据。)*
+### 方式二：DSH（DeepSeek Harness 桌面端）用户
 
-### 2. 直接这样调用
+如果你使用 DeepSeek Harness（DSH），可以通过一键安装器 [Planners Form](https://github.com/thePlannerIvan/planners-form) 在设置页勾选安装 `sparkling`（或安装 `planners-proposal` 时一并装好）；本 Skill 为纯对话研讨协议，不依赖任何侧栏插件，在各平台使用体验完全一致。
+
+### 装完怎么对 AI 开口？（直接复制）
 
 ```text
 用 $sparkling 带着这些资料和我讨论：为什么近三个月用户满意度上升，但次月续费率在掉？
@@ -75,8 +65,39 @@ git clone https://github.com/thePlannerIvan/sparkling.git ~/.claude/skills/spark
 
 ---
 
-## 目录、协议与商业合作
+<details>
+<summary>开发者说明：思维树状态、出口格式与目录结构（普通用户可忽略）</summary>
 
-- **目录构成**：`SKILL.md`（真人对话纪律、先定目标与方向、250 字单点交锋、拐点进度提示、思维演化树及两类结案格式）。
-- **许可与归属**：以 [AGPL-3.0-only](LICENSE) 发布；出处见 [NOTICE](NOTICE)，工作白板可留项目标识，最终客户汇报文件默认不带署名；商标边界见 [TRADEMARK.md](TRADEMARK.md)。
-- **商业合作**：企业团队共创引导流程定制、战略工作坊支持或闭源授权，请联系 `Lawyif@163.com` 或访问 [demyth.info](https://demyth.info)，详见 [COMMERCIAL.md](COMMERCIAL.md)。
+### 核心机制
+
+- **认知状态追踪（`sparkling-whiteboard.md`）**：维护 `正在聊 / 已定 / 已否 / 待重看 / 待聊` 五态思维演化树，支持跨会话断点续接；否决的旧假设不再重启，上游节点变向时下游自动标记重看。
+- **两类收口出口**：《Aha! Moment 顿悟纪要》与《关键分歧与取证清单》；当卡点来自外部信息缺口时提示配合通用 `/research` 收集原始证据。
+
+### 目录结构
+
+```text
+sparkling/
+└── SKILL.md                   # 对话纪律、先定目标与方向、250 字单点交锋、思维树及两类结案格式
+```
+
+*(纯认知对话协议 Skill，无本地运行脚本与外部测试依赖。)*
+
+</details>
+
+---
+
+## 品牌边界、开源协议与商业合作
+
+- **许可协议**：以 [AGPL-3.0-only](LICENSE) 发布，允许商业使用；若对外提供修改版或网络服务，须按协议公开对应源码。
+- **署名边界**：出处保留于 [NOTICE](NOTICE)，工作白板可留项目标识，最终客户汇报文件默认不带署名；商标边界见 [TRADEMARK.md](TRADEMARK.md)。
+- **商业支持**：企业团队共创引导流程定制、战略工作坊支持或闭源授权，请联系 `Lawyif@163.com` 或访问 [demyth.info](https://demyth.info)，详见 [COMMERCIAL.md](COMMERCIAL.md)。
+
+## 相关项目
+
+- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案策略共创与 Storyline 工作台
+- [Planners Quali Box](https://github.com/thePlannerIvan/planners-quali-box) —— 海量访谈与评论语料的定性洞察研究
+- [Storytelling](https://github.com/thePlannerIvan/storytelling) —— 叙事推进与结构张力重构
+
+## English Summary
+
+Sparkling is a high-friction collaborative thinking Skill that turns AI from a polite summarizer into a sharp sparring partner. Using anomaly-driven probing, lateral provocation, Occam's razor pruning, and a live thought-tree whiteboard (`sparkling-whiteboard.md`), it helps strategists break through messy business problems round by round.
