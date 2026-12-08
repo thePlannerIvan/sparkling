@@ -1,6 +1,6 @@
 ---
 name: sparkling
-description: 与用户携带材料进行高认知摩擦力（cognitive friction）研讨：先对齐目标与方向，再用横向挑衅（PO）、概念混成与奥卡姆剃刀击穿隐性假设、涌现底层洞察（Aha! Moment），以思维树（thought tree）追踪多轮思路演化。用于业务难题研讨、多源资料找思路、方案核心观点打磨或需要认知破局的对话。
+description: 携带材料进行高认知摩擦力（cognitive friction）研讨，击穿隐性假设、用思维树追踪思路演化。用于业务难题破局或方案观点打磨。
 ---
 
 # Sparkling
