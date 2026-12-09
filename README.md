@@ -8,6 +8,16 @@
 
 ---
 
+<p align="center">
+  <a href="https://demyth.info/skills/#sparkling" title="点击观看 1080p 有声完整产品演示">
+    <img src="https://demyth.info/skills/media/sparkling-preview-v1.webp" alt="Sparkling 产品交互演示：不是 AI 替你想，是 AI 逼你想" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <em>不是 AI 替你想，是 AI 逼你想：高认知摩擦力研讨，撞出真正的 Aha! Moment · <a href="https://demyth.info/skills/#sparkling">观看 1080p 有声完整演示 ↗</a></em>
+</p>
+
 ## 一句话看懂：它帮你做什么
 
 你把一份复杂业务难题和背景材料扔给普通聊天窗口，AI 通常会直接给你吐出一篇 1500 字四平八稳的《深度原因分析综述》——读起来每一条都对，合上屏幕一条都没用。
