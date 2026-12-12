@@ -42,7 +42,7 @@
 | --- | --- | --- |
 | 卡在某个业务反常（如“满意度涨了但续费跌了”），手头有点材料想撞破思维惯性 | **本 Skill (`sparkling`)** | 高摩擦、快节奏、共创底层因果解释 |
 | 手头是几百条访谈原话/社媒评论，需要全量分门别类并审计正反比例 | [`planners-quali-box`](https://github.com/thePlannerIvan/planners-quali-box) | `quali-box` 负责全量语料编码与可回源研究报告，不适合当轻快头脑风暴 |
-| 已经讨论清楚核心判断，要把多家观点整理成整套商业提案主线并上工作台打磨 | [`planners-proposal`](https://github.com/thePlannerIvan/planners-proposal) | `Proposal` 内部讨论阶段会按需调用 `sparkling`，但更重主线组织与工作台交付 |
+| 已经讨论清楚核心判断，要把多家观点整理成整套商业提案主线并在 Planners-note 审阅打磨 | [`planners-proposal`](https://github.com/thePlannerIvan/planners-proposal) | `Proposal` 内部讨论阶段会按需调用 `sparkling`，但更重提案主线组织与审阅交接 |
 
 ---
 
@@ -104,7 +104,7 @@ sparkling/
 
 ## 相关项目
 
-- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案策略共创与 Storyline 工作台
+- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案主线（Storyline）共创与审阅协议
 - [Planners Quali Box](https://github.com/thePlannerIvan/planners-quali-box) —— 海量访谈与评论语料的定性洞察研究
 - [Storytelling](https://github.com/thePlannerIvan/storytelling) —— 叙事推进与结构张力重构
 
