@@ -1,10 +1,10 @@
-# Sparkling
+# <img src="assets/planners-desk.svg" width="32" height="32" alt="" /> Sparkling
 
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-2563eb)](LICENSE)
 
 **不是一个只会说“您说得太对了”的笔记整理器，而是一个带着材料和你短兵相接的思考对手——专攻用反常撞击、横向挑衅与奥卡姆剃刀陪你打穿业务卡点。**
 
-> 作者：阿祖不看 TVC（小红书同名）· [demyth.info](https://demyth.info) · [Lawyif@163.com](mailto:Lawyif@163.com)
+> [Planner’s Desk](https://demyth.info/skills/) · 作者：阿祖不看 TVC（小红书同名）· [demyth.info](https://demyth.info) · [Lawyif@163.com](mailto:Lawyif@163.com)
 
 ---
 
