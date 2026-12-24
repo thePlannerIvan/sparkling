@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://demyth.info/skills/#sparkling" title="点击观看 1080p 有声完整产品演示">
-    <img src="https://demyth.info/skills/media/sparkling-preview-v1.webp" alt="Sparkling 产品交互演示：不是 AI 替你想，是 AI 逼你想" width="100%" />
+    <img src="https://demyth.info/skills/media/sparkling-preview-v4.webp" alt="Sparkling 产品交互演示：不是 AI 替你想，是 AI 逼你想" width="100%" />
   </a>
 </p>
 
